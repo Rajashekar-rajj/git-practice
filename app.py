@@ -10,3 +10,7 @@ print("I cupdated the file......")
 print("creating merge conflict")
 print("merge conflict created in the GetHub repo")
 
+def welcome():
+    print("Welcome to SecureBank")
+
+welcome()
