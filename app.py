@@ -11,3 +11,7 @@ print("creating merge conflict")
 print("merge conflict created in the GetHub repo")
 print ("merging the changes to the main from the feature")
 
+def welcome():
+    print("Welcome to SecureBank")
+
+welcome()
